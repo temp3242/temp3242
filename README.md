@@ -7,13 +7,13 @@
 ### I'm a student at [Universidade Federal da Paraíba (UFPB)](https://www.ufpb.br), currently studying Computer Engineering at the [Centro de Informática (CI)](https://www.ci.ufpb.br).
 <p>
   <img
-    src="https://github-readme-stats.vercel.app/api?username=temp3242&show_icons=true&title_color=238636&text_color=c9d1d9&icon_color=e3b341&bg_color=0d1117&cache_seconds=2300"
+    src="https://github-readme-stats.vercel.app/api?username=temp3242&show_icons=true&title_color=238636&text_color=c9d1d9&icon_color=e3b341&bg_color=0d1117"
     alt="Github Stats"
     align="middle"
     valign="middle"
   />
  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=temp3242&layout=compact&show_icons=true&title_color=238636&text_color=c9d1d9&icon_color=e3b341&bg_color=0d1117&cache_seconds=2300"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=temp3242&layout=compact&show_icons=true&title_color=238636&text_color=c9d1d9&icon_color=e3b341&bg_color=0d1117"
     alt="Most used languages"
     align="middle"
     valign="middle"
